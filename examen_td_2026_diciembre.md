@@ -200,7 +200,7 @@ D) ConfigMap
 * C) Cloud Functions 2.ª gen soporta tráfico dividido por revisiones.
 * D) Eventarc enruta eventos desde servicios de GCP hacia Cloud Run.
 
-**Respuesta correcta:** A, C, D
+**Respuesta correcta:** B
 
 ---
 

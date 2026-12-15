@@ -46,5 +46,5 @@ jobs:
         kubectl apply -f k8s/redis-secret.yaml
         kubectl apply -f k8s/redis-statefulset.yaml
         kubectl apply -f k8s/redis-hl-svc.yaml
-        kubectl apply -f k8s/redis-hl-svc.yaml
+        kubectl apply -f k8s/redis-svc.yaml
         kubectl rollout restart deployment/api-gw

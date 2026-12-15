@@ -222,4 +222,4 @@ D) ConfigMap
 * C) `git push -u` vincula la rama local con su rama remota.
 * D) `git clone` descarga únicamente el último commit sin historial.
 
-**Respuesta correcta:** A, B
+**Respuesta correcta:** A, B, C
